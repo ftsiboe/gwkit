@@ -51,6 +51,10 @@ utils::globalVariables(c("value", "longitude", "latitude",
                                p = p, theta = theta, longlat = longlat)
   dMat_os  <- GWmodel::gw.dist(dp.locat = coords_obs, rp.locat = coords_all,
                                p = p, theta = theta, longlat = longlat)
+  # gw.dist() returns rp.n x dp.n here, but gwss(dMat = ) needs dp.n x rp.n (data points x
+  # summary locations): "Dimensions of dMat are not correct" whenever the prediction points differ
+  # from the observations (arpcPriceBasis::estimate_gw_basis() at grid cells, 2026-10-20)
+  if (nrow(dMat_os) != nrow(coords_obs) && ncol(dMat_os) == nrow(coords_obs)) dMat_os <- t(dMat_os)
   list(dMat_sub = dMat_sub, dMat_os = dMat_os, sub_ids = sub_ids, n_obs = n_obs)
 }
 
