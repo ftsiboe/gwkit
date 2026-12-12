@@ -9,7 +9,7 @@ requests.
 
 All contributions require agreement to the project's
 [Contributor License Agreement](CLA.md). In short: you keep ownership of
-your work, and you grant the maintainer (TERRA ANALYTICS LLC) a broad
+your work, and you grant the maintainer (Ama-Gyamfi Consulting Group LLC) a broad
 license to it — including the right to sublicense — so the project retains
 the flexibility to be offered under additional license terms in the future.
 

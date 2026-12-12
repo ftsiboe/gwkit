@@ -3,12 +3,12 @@ Type: Package
 Title: Convenience Wrappers and Workflows for Geographically Weighted Analysis
 Version: 0.0.0.9001
 Author: Francis Tsiboe [aut, cre] (<https://orcid.org/0000-0001-5984-1072>),
-    TERRA ANALYTICS LLC [cph, fnd]
+    Ama-Gyamfi Consulting Group LLC [cph, fnd]
 Maintainer: Francis Tsiboe <ftsiboe@hotmail.com>
 Contributor: -
 Reviewer: -
 Creator: Francis Tsiboe
-Copyright: TERRA ANALYTICS LLC (Kansas, USA)
+Copyright: Ama-Gyamfi Consulting Group LLC
 Description: A toolkit of convenience wrappers and reproducible workflows around
     'GWmodel' and related spatial packages ('sf', 'terra', 'sp') for
     geographically weighted analysis. Provides point-, polygon-, and county-level

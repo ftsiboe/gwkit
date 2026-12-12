@@ -1,7 +1,7 @@
 # rfcipCalcPass Individual Contributor License Agreement (v1.1)
 
 Thank you for your interest in contributing to **rfcipCalcPass** (the "Project"),
-maintained by **TERRA ANALYTICS LLC**, a Kansas (USA) limited liability
+maintained by **Ama-Gyamfi Consulting Group LLC**, a Kansas (USA) limited liability
 company (the "Maintainer"). This Contributor License Agreement
 ("Agreement") clarifies the intellectual-property rights granted with
 Contributions from any person or entity. This is a license, not a transfer:
@@ -65,4 +65,4 @@ GPL-3. Section 2's sublicensing grant preserves the Maintainer's ability to
 offer the Project under additional license terms (dual licensing) in the
 future without needing to re-contact every contributor. Contributors always
 retain the right to use their own work however they wish. Project contact:
-Francis Tsiboe (ftsiboe@hotmail.com), on behalf of TERRA ANALYTICS LLC.*
+Francis Tsiboe (ftsiboe@hotmail.com), on behalf of Ama-Gyamfi Consulting Group LLC.*
