@@ -32,8 +32,10 @@ Imports:
     dplyr,
     urbnmapr,
     methods,
-    stats
+    stats,
+    RANN
 Suggests:
+    gstat,
     testthat (>= 3.0.0),
     knitr,
     rmarkdown,
